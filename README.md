@@ -1,0 +1,1 @@
+# Parte-Practica-Parcial-2-Estadistica-1-2025-2
